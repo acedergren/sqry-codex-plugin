@@ -1,0 +1,44 @@
+{
+  "name": "sqry",
+  "version": "0.1.0",
+  "description": "Semantic code search for Codex via sqry's AST and graph-based MCP server.",
+  "author": {
+    "name": "Verivus OSS",
+    "url": "https://github.com/verivus-oss"
+  },
+  "homepage": "https://sqry.dev/docs/",
+  "repository": "https://github.com/verivus-oss/sqry",
+  "license": "MIT",
+  "keywords": [
+    "sqry",
+    "semantic-search",
+    "mcp",
+    "code-search",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "sqry",
+    "shortDescription": "Semantic code search and graph analysis",
+    "longDescription": "Bring sqry's AST and graph-driven code search into Codex with a local MCP server, focused skills, and setup guidance for semantic queries, call graphs, dependency impact, and symbol discovery.",
+    "developerName": "Verivus OSS",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://sqry.dev/docs/",
+    "privacyPolicyURL": "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement",
+    "termsOfServiceURL": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "defaultPrompt": [
+      "Use sqry to find the exact symbol I should edit in this codebase.",
+      "Trace the callers and callees around this function with sqry.",
+      "Show the dependency impact of changing this module with sqry."
+    ],
+    "brandColor": "#1F6FEB",
+    "composerIcon": "./assets/sqry-small.svg",
+    "logo": "./assets/sqry.svg",
+    "screenshots": []
+  }
+}
