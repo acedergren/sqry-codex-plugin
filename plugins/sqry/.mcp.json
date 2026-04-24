@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sqry": {
+      "command": "sqry-mcp",
+      "note": "Local stdio MCP server for sqry semantic code search. Install sqry first, then run `sqry index` in the target workspace before using the tools."
+    }
+  }
+}

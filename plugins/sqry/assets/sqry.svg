@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="sqry logo">
+  <rect width="256" height="256" rx="40" fill="#0B1220"/>
+  <rect x="24" y="24" width="208" height="208" rx="32" fill="#1F6FEB"/>
+  <path d="M66 82c0-8.8 7.2-16 16-16h42c39.8 0 72 32.2 72 72s-32.2 72-72 72H82c-8.8 0-16-7.2-16-16V82z" fill="#ffffff"/>
+  <path d="M112 104h24c18.8 0 34 15.2 34 34s-15.2 34-34 34h-24v-68z" fill="#1F6FEB"/>
+  <circle cx="186" cy="186" r="26" fill="#7CC4FF"/>
+</svg>
